@@ -1,5 +1,4 @@
-## Hi I am Rejina Karki 
-Aspiring Fullstack Developer
+## Hi,I'm Rejina Karki 
 
 <!--
 **rejinaakarki/rejinaakarki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
