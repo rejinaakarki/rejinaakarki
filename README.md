@@ -9,7 +9,7 @@ I'm a B.Sc. CSIT student interested in software development, technology, and pro
 
 ### 🎓 Education
 - B.Sc. CSIT
-- Interested in Computer Science and Software Engineering.
+
 
 ### 💻 Technical Skills
 - HTML
