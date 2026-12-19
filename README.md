@@ -1,10 +1,33 @@
-## Hi,I'm Rejina Karki 
 
-<!--
-**rejinaakarki/rejinaakarki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there! 👋
 
-Here are some ideas to get you started:
+## I'm a Computer Science Student
 
-- 🔭 I’m currently working on Enhancing my skill.
-- 🌱 I’m currently learning Python.
--->
+Welcome to my GitHub profile!
+
+I'm a B.Sc. CSIT student interested in software development, technology, and problem-solving.
+
+### 🎓 Education
+- B.Sc. CSIT
+- Interested in Computer Science and Software Engineering.
+
+### 💻 Technical Skills
+- HTML
+- CSS
+- JavaScript
+- C Programming
+- Python (Learning)
+
+
+### 🎯 Interests
+- Software Development
+- Technology and Innovation
+- Learning New Technologies
+- Problem Solving
+
+### 📫 Connect With Me
+- mail: karkirejina268@gmail.com
+- linkedin : https://www.linkedin.com/in/rejina-karki-/ 
+
+
+
