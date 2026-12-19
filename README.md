@@ -2,7 +2,7 @@
 # Hi there! 👋
 
 ## Welcome to my GitHub profile!
-Hi, I'm **Rejina Kaarki**.
+Hi, I'm **Rejina Karki**.
 
 I'm a B.Sc. CSIT student passionate about software development, technology, and problem-solving. I'm currently exploring **Full-Stack Development**, building my programming skills, and learning how to turn ideas into practical applications.
 
